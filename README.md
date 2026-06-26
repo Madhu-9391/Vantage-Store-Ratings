@@ -1,4 +1,4 @@
-# Vantage — Store Ratings Platform
+# Vantage - Store Ratings Platform
 
 A full-stack web app where members rate stores (1–5), store owners track their
 average rating and reviewers, and a system administrator manages users and
