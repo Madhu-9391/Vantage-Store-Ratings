@@ -1,0 +1,128 @@
+.store-browse__search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--ink-800);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  max-width: 420px;
+  color: var(--text-tertiary);
+}
+
+.store-browse__search input {
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 14px;
+  flex: 1;
+}
+
+.store-browse__search input::placeholder {
+  color: var(--text-tertiary);
+}
+
+.store-browse__search input:focus {
+  outline: none;
+}
+
+.store-browse__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.store-card {
+  background: var(--ink-800);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.store-card:hover {
+  border-color: var(--ink-600);
+}
+
+.store-card__top {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.store-card__name {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: -0.005em;
+}
+
+.store-card__overall {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.store-card__overall-value {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.store-card__count {
+  font-size: 12.5px;
+  color: var(--text-tertiary);
+}
+
+.store-card__address {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.store-card__divider {
+  height: 1px;
+  background: var(--line);
+  margin: 2px 0;
+}
+
+.store-card__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.store-card__your-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 8px;
+}
+
+.store-browse__loading,
+.store-browse__empty {
+  padding: 60px 20px;
+  text-align: center;
+  color: var(--text-tertiary);
+  background: var(--ink-800);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.store-browse__empty h3 {
+  font-family: var(--font-display);
+  color: var(--text-primary);
+  margin: 0 0 6px;
+}
+
+.store-browse__empty p {
+  margin: 0;
+  font-size: 13.5px;
+}

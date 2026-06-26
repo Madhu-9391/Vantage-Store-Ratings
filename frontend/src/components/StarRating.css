@@ -1,0 +1,68 @@
+.star-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.star-rating__stars {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.star-rating__star {
+  background: none;
+  border: none;
+  padding: 2px;
+  display: inline-flex;
+  color: var(--text-tertiary);
+  transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.star-rating__star:not(:disabled):hover {
+  transform: scale(1.18) rotate(-4deg);
+  color: var(--accent);
+}
+
+.star-rating__star:not(:disabled):active {
+  transform: scale(0.92);
+}
+
+.star-rating--readonly .star-rating__star {
+  cursor: default;
+  transform: none !important;
+}
+
+.star-rating__track {
+  position: relative;
+  display: inline-block;
+  width: var(--star-size);
+  height: var(--star-size);
+}
+
+.star-rating__track .glyph {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.star-rating__fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  overflow: hidden;
+  color: var(--accent);
+  transition: width 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  filter: drop-shadow(0 0 6px rgba(232, 105, 58, 0.35));
+}
+
+.star-rating__fill .glyph {
+  width: var(--star-size);
+  height: var(--star-size);
+}
+
+.star-rating__value {
+  font-size: 13px;
+  color: var(--text-secondary);
+  letter-spacing: 0.02em;
+}

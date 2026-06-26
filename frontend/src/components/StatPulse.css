@@ -1,0 +1,48 @@
+.stat-pulse {
+  background: var(--ink-800);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.stat-pulse__label {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.stat-pulse__value {
+  font-family: var(--font-display);
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.stat-pulse__track {
+  height: 3px;
+  background: var(--ink-600);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.stat-pulse__fill {
+  height: 100%;
+  border-radius: 2px;
+  background: var(--accent);
+  transition: width 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.stat-pulse--success .stat-pulse__fill {
+  background: var(--success);
+}
+
+.stat-pulse--accent .stat-pulse__fill {
+  background: var(--accent);
+}
